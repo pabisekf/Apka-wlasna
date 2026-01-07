@@ -1,0 +1,59 @@
+# Pliki systemowe Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Pliki systemowe macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Pliki IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Pliki Node.js (jeśli używasz)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Pliki Python (jeśli używasz)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Pliki kompilacji
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.o
+*.obj
+
+# Pliki tymczasowe
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+
+# Pliki środowiskowe
+.env
+.env.local
+.env.*.local
+
+# Pliki build
+dist/
+build/
+*.egg-info/
